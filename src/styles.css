@@ -1,0 +1,49 @@
+@import "@fontsource/manrope/latin-500.css";
+@import "@fontsource/manrope/latin-700.css";
+@import "@fontsource/manrope/latin-800.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-app-bg: #060606;
+  --color-app-surface: #101010;
+  --color-app-surface-2: #141414;
+  --color-app-border: #232323;
+  --color-app-border-strong: #303030;
+  --color-app-text: #f5f5f5;
+  --color-app-muted: #989898;
+  --color-app-muted-strong: #b7b7b7;
+  --color-app-success: #c8e8ce;
+  --color-app-success-bg: rgba(200, 232, 206, 0.08);
+  --color-app-warning: #f1c97b;
+  --color-app-warning-bg: rgba(241, 201, 123, 0.09);
+  --color-app-danger: #ff9a9a;
+  --color-app-danger-bg: rgba(255, 154, 154, 0.1);
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html,
+  body,
+  #app {
+    min-height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-app-bg);
+    color: var(--color-app-text);
+  }
+
+  button,
+  input {
+    font: inherit;
+  }
+}
